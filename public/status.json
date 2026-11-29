@@ -1,0 +1,14 @@
+{
+    "schema": "codeatorium-status",
+    "schemaVersion": 1,
+    "packages": {
+        "codeatorium-ui": {
+            "latest": "0.3.0",
+            "testing": null
+        },
+        "codeatorium-brand": {
+            "latest": "0.3.0",
+            "testing": null
+        }
+    }
+}

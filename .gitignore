@@ -1,0 +1,7 @@
+# Editor settings
+.vscode/*
+!.vscode/extensions.json
+
+# System files
+.DS_Store
+Thumbs.db
